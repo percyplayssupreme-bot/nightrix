@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nightrix Client</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#000;color:#fff;overflow:hidden}
+#particles{position:fixed;inset:0;z-index:-1}
+.content{text-align:center;padding:70px 20px}
+h1{font-size:60px;color:#b300ff;text-shadow:0 0 20px #b300ff}
+p{max-width:700px;margin:auto;color:#ccc}
+.button{display:inline-block;margin:12px;padding:13px 24px;border-radius:10px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#b300ff,#6a00ff);box-shadow:0 0 20px #b300ff}
+.button:hover{transform:scale(1.05)}
+.discord{background:linear-gradient(135deg,#5865F2,#3b4bff);box-shadow:0 0 20px #5865F2}
+.card{display:inline-block;width:220px;margin:10px;padding:20px;background:rgba(255,255,255,.05);border:1px solid rgba(179,0,255,.25);border-radius:12px}
+</style></head>
+<body>
+<canvas id="particles"></canvas>
+<div class="content">
+<h1>NIGHTRIX</h1>
+<p>A next-generation Minecraft client built for precision, control, and domination.</p>
+<a class="button" href="download.html" onclick="alert('Nightrix Client is coming soon!');return false;">Coming Soon</a>
+<a class="button discord" href="https://discord.gg/fAH2Tas7x" target="_blank" rel="noopener noreferrer">Join Discord</a>
+<h2>Features</h2>
+<div class="card">⚡ Performance Boost</div>
+<div class="card">🎯 Precision Control</div>
+<div class="card">🧠 Smart Modules</div>
+</div>
+<script>
+const c=document.getElementById('particles'),x=c.getContext('2d');
+function rs(){c.width=innerWidth;c.height=innerHeight}rs();onresize=rs;
+let p=[...Array(80)].map(()=>({x:Math.random()*c.width,y:Math.random()*c.height,vx:(Math.random()-.5),vy:(Math.random()-.5),s:Math.random()*2+1}));
+(function a(){x.clearRect(0,0,c.width,c.height);for(let i of p){i.x+=i.vx;i.y+=i.vy;if(i.x<0||i.x>c.width)i.vx*=-1;if(i.y<0||i.y>c.height)i.vy*=-1;x.beginPath();x.fillStyle='#b300ff';x.shadowBlur=10;x.shadowColor='#b300ff';x.arc(i.x,i.y,i.s,0,6.28);x.fill()}requestAnimationFrame(a)})();
+</script></body></html>

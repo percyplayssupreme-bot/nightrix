@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050008;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== PARTICLES CANVAS ===== */
+#particles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #b300ff;
+}
+
+/* ===== HERO ===== */
+#hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    color: #b300ff;
+    text-shadow: 0 0 25px #b300ff;
+}
+
+.hero-content h2 {
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+.hero-content p {
+    margin-top: 15px;
+    max-width: 600px;
+    color: #ccc;
+}
+
+/* ===== BUTTONS ===== */
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.download-btn,
+.discord-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #b300ff;
+}
+
+.download-btn {
+    background: linear-gradient(135deg, #b300ff, #6a00ff);
+}
+
+.discord-btn {
+    background: linear-gradient(135deg, #5865F2, #3b4bff);
+}
+
+.download-btn:hover,
+.discord-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: #b300ff;
+}
+
+/* ===== FEATURES ===== */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.feature-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(179,0,255,0.3);
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ===== GALLERY ===== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #b300ff;
+}
+
+/* ===== FAQ ===== */
+.faq-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(179,0,255,0.3);
+    padding: 20px;
+    margin: 10px auto;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    padding: 40px;
+    text-align: center;
+    color: #777;
+}

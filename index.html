@@ -1,32 +1,322 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Nightrix Client</title>
-<style>
-body{margin:0;font-family:Arial,sans-serif;background:#000;color:#fff;overflow:hidden}
-#particles{position:fixed;inset:0;z-index:-1}
-.content{text-align:center;padding:70px 20px}
-h1{font-size:60px;color:#b300ff;text-shadow:0 0 20px #b300ff}
-p{max-width:700px;margin:auto;color:#ccc}
-.button{display:inline-block;margin:12px;padding:13px 24px;border-radius:10px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#b300ff,#6a00ff);box-shadow:0 0 20px #b300ff}
-.button:hover{transform:scale(1.05)}
-.discord{background:linear-gradient(135deg,#5865F2,#3b4bff);box-shadow:0 0 20px #5865F2}
-.card{display:inline-block;width:220px;margin:10px;padding:20px;background:rgba(255,255,255,.05);border:1px solid rgba(179,0,255,.25);border-radius:12px}
-</style></head>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
 <body>
+
 <canvas id="particles"></canvas>
-<div class="content">
-<h1>NIGHTRIX</h1>
-<p>A next-generation Minecraft client built for precision, control, and domination.</p>
-<a class="button" href="download.html" onclick="alert('Nightrix Client is coming soon!');return false;">Coming Soon</a>
-<a class="button discord" href="https://discord.gg/fAH2Tas7x" target="_blank" rel="noopener noreferrer">Join Discord</a>
-<h2>Features</h2>
-<div class="card">⚡ Performance Boost</div>
-<div class="card">🎯 Precision Control</div>
-<div class="card">🧠 Smart Modules</div>
+
+<nav class="navbar">
+
+<div class="logo">
+
+NIGHTRIX
+
 </div>
-<script>
-const c=document.getElementById('particles'),x=c.getContext('2d');
-function rs(){c.width=innerWidth;c.height=innerHeight}rs();onresize=rs;
-let p=[...Array(80)].map(()=>({x:Math.random()*c.width,y:Math.random()*c.height,vx:(Math.random()-.5),vy:(Math.random()-.5),s:Math.random()*2+1}));
-(function a(){x.clearRect(0,0,c.width,c.height);for(let i of p){i.x+=i.vx;i.y+=i.vy;if(i.x<0||i.x>c.width)i.vx*=-1;if(i.y<0||i.y>c.height)i.vy*=-1;x.beginPath();x.fillStyle='#b300ff';x.shadowBlur=10;x.shadowColor='#b300ff';x.arc(i.x,i.y,i.s,0,6.28);x.fill()}requestAnimationFrame(a)})();
-</script></body></html>
+
+<ul>
+
+<li><a href="#hero">Home</a></li>
+
+<li><a href="#features">Features</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+<li><a href="download.html">Download</a></li>
+
+</ul>
+
+</nav>
+
+<section id="hero">
+
+<div class="hero-content">
+
+<h1>NIGHTRIX</h1>
+
+<h2>
+
+The Next Generation Minecraft Client
+
+</h2>
+
+<p>
+
+Power. Precision. Performance.
+
+Built for players who demand speed,
+precision, smooth gameplay and a beautiful interface.
+
+Nightrix combines performance, customization,
+and modern design into one client.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="download.html"
+
+class="download-btn"
+
+onclick="alert('Nightrix Client is coming soon!');return false;">
+
+Coming Soon
+
+</a>
+
+<a href="https://discord.gg/fAH2Tas7x"
+
+target="_blank"
+
+class="discord-btn">
+
+Join Discord
+
+</a>
+
+</div>
+
+</div>
+
+<div class="scroll">
+
+↓
+
+</div>
+
+</section>
+
+<section id="features">
+
+<h2>
+
+Features
+
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+⚡
+
+<h3>
+
+High Performance
+
+</h3>
+
+<p>
+
+Optimized rendering engine for higher FPS.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+🎯
+
+<h3>
+
+Precision Combat
+
+</h3>
+
+<p>
+
+Fast and responsive combat modules.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+🧠
+
+<h3>
+
+Smart Modules
+
+</h3>
+
+<p>
+
+Easy configuration with smooth animations.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+🎨
+
+<h3>
+
+Modern ClickGUI
+
+</h3>
+
+<p>
+
+Beautiful animated interface.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+🚀
+
+<h3>
+
+Constant Updates
+
+</h3>
+
+<p>
+
+New modules and improvements every release.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+🛡
+
+<h3>
+
+Reliable
+
+</h3>
+
+<p>
+
+Stable gameplay and polished experience.
+
+</p>
+
+</div>
+
+</div>
+
+</section><section id="gallery">
+
+<h2>Client Screenshot Gallery</h2>
+
+<p class="section-description">
+Take a look at the clean interface and powerful modules of Nightrix.
+</p>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="images/clickgui.png" alt="ClickGUI">
+<h3>ClickGUI</h3>
+</div>
+
+<div class="gallery-item">
+<img src="images/hud.png" alt="HUD">
+<h3>HUD</h3>
+</div>
+
+<div class="gallery-item">
+<img src="images/modules.png" alt="Modules">
+<h3>Modules</h3>
+</div>
+
+<div class="gallery-item">
+<img src="images/combat.png" alt="Combat">
+<h3>Combat</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-container">
+
+<div class="faq-card">
+<h3>❓ Is Nightrix free?</h3>
+<p>Yes! Nightrix will be completely free to download.</p>
+</div>
+
+<div class="faq-card">
+<h3>🎮 Which Minecraft versions are supported?</h3>
+<p>The first public release supports Minecraft 1.21.1.</p>
+</div>
+
+<div class="faq-card">
+<h3>💬 Where can I get support?</h3>
+<p>Join our Discord server for announcements, support and updates.</p>
+</div>
+
+<div class="faq-card">
+<h3>📥 When will Nightrix release?</h3>
+<p>The first public version is coming soon. Stay tuned on Discord.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="discord">
+
+<h2>Join Our Community</h2>
+
+<p>
+Become part of the Nightrix community and never miss an update.
+</p>
+
+<a href="https://discord.gg/fAH2Tas7x"
+target="_blank"
+class="discord-btn">
+
+Join Discord
+
+</a>
+
+</section>
+
+<footer>
+
+<h2>NIGHTRIX CLIENT</h2>
+
+<p>
+Built for Minecraft players who demand speed, precision and style.
+</p>
+
+<p class="copyright">
+© 2026 Nightrix Client • All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
